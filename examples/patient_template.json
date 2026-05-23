@@ -1,0 +1,28 @@
+{
+  "patient_info": {
+    "patient_id": "",
+    "name": "",
+    "gender": "",
+    "birth_date": "",
+    "blood_type": "未知",
+    "allergies": [],
+    "chronic_diseases": [],
+    "emergency_contact": {
+      "name": "",
+      "relationship": "",
+      "phone": ""
+    },
+    "created_at": "",
+    "last_updated": ""
+  },
+  "medical_records": [],
+  "health_indicators_tracking": {
+    "tracked_indicators": []
+  },
+  "follow_up_reminders": [],
+  "metadata": {
+    "version": "1.0",
+    "last_analysis_date": "",
+    "total_records": 0
+  }
+}

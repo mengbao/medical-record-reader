@@ -1,0 +1,287 @@
+{
+  "patient_info": {
+    "patient_id": "P_ZhangSan_19850315",
+    "name": "张三",
+    "gender": "男",
+    "birth_date": "1985-03-15",
+    "blood_type": "A",
+    "allergies": ["青霉素"],
+    "chronic_diseases": ["高血压"],
+    "emergency_contact": {
+      "name": "李四",
+      "relationship": "配偶",
+      "phone": "138****8888"
+    },
+    "created_at": "2024-01-15T10:00:00Z",
+    "last_updated": "2024-03-20T15:30:00Z"
+  },
+  "medical_records": [
+    {
+      "record_id": "R_20240320_001",
+      "visit_date": "2024-03-20",
+      "hospital": "北京协和医院",
+      "department": "心内科",
+      "doctor": "王医生",
+      "visit_type": "复查",
+      "chief_complaint": "高血压复查，近期偶有头晕",
+      "diagnosis": [
+        {
+          "name": "高血压病2级",
+          "icd_code": "I10",
+          "type": "主要诊断"
+        }
+      ],
+      "examination_results": [
+        {
+          "exam_type": "血常规",
+          "exam_date": "2024-03-20",
+          "items": [
+            {
+              "indicator_name": "血红蛋白",
+              "indicator_value": "145",
+              "unit": "g/L",
+              "reference_range": "120-160",
+              "status": "正常"
+            },
+            {
+              "indicator_name": "白细胞计数",
+              "indicator_value": "6.8",
+              "unit": "×10^9/L",
+              "reference_range": "4-10",
+              "status": "正常"
+            },
+            {
+              "indicator_name": "血小板计数",
+              "indicator_value": "220",
+              "unit": "×10^9/L",
+              "reference_range": "100-300",
+              "status": "正常"
+            }
+          ]
+        },
+        {
+          "exam_type": "生化检查",
+          "exam_date": "2024-03-20",
+          "items": [
+            {
+              "indicator_name": "空腹血糖",
+              "indicator_value": "6.5",
+              "unit": "mmol/L",
+              "reference_range": "3.9-6.1",
+              "status": "偏高"
+            },
+            {
+              "indicator_name": "总胆固醇",
+              "indicator_value": "5.8",
+              "unit": "mmol/L",
+              "reference_range": "<5.2",
+              "status": "偏高"
+            },
+            {
+              "indicator_name": "低密度脂蛋白",
+              "indicator_value": "3.6",
+              "unit": "mmol/L",
+              "reference_range": "<3.4",
+              "status": "偏高"
+            },
+            {
+              "indicator_name": "肌酐",
+              "indicator_value": "88",
+              "unit": "μmol/L",
+              "reference_range": "44-133",
+              "status": "正常"
+            }
+          ]
+        },
+        {
+          "exam_type": "血压测量",
+          "exam_date": "2024-03-20",
+          "items": [
+            {
+              "indicator_name": "收缩压",
+              "indicator_value": "138",
+              "unit": "mmHg",
+              "reference_range": "90-140",
+              "status": "正常"
+            },
+            {
+              "indicator_name": "舒张压",
+              "indicator_value": "88",
+              "unit": "mmHg",
+              "reference_range": "60-90",
+              "status": "正常"
+            }
+          ]
+        }
+      ],
+      "doctor_advice": "继续服用降压药，低盐低脂饮食，3个月后复查血糖血脂",
+      "next_visit_date": "2024-06-20",
+      "ai_interpretation": {
+        "summary": "本次复查显示血压控制良好，但血糖和血脂指标较上次有所升高，需要关注代谢问题。",
+        "key_findings": [
+          "血压控制在正常范围内，较上次有所改善",
+          "空腹血糖偏高，较上次升高0.3mmol/L",
+          "血脂三项指标均偏高，低密度脂蛋白持续升高"
+        ],
+        "indicator_analysis": [
+          {
+            "indicator": "收缩压",
+            "current_value": "138 mmHg",
+            "previous_value": "145 mmHg",
+            "change_trend": "下降",
+            "interpretation": "血压控制有改善，降压治疗有效"
+          },
+          {
+            "indicator": "空腹血糖",
+            "current_value": "6.5 mmol/L",
+            "previous_value": "6.2 mmol/L",
+            "change_trend": "上升",
+            "interpretation": "血糖略有升高，已超出正常范围，建议关注饮食控制"
+          },
+          {
+            "indicator": "低密度脂蛋白",
+            "current_value": "3.6 mmol/L",
+            "previous_value": "3.2 mmol/L",
+            "change_trend": "上升",
+            "interpretation": "坏胆固醇持续升高，增加心血管风险"
+          }
+        ],
+        "health_alerts": [
+          "⚠️ 空腹血糖偏高，建议咨询医生是否需要进一步检查糖化血红蛋白",
+          "⚠️ 血脂异常，低密度脂蛋白持续升高，建议咨询医生评估心血管风险"
+        ],
+        "interpretation_date": "2024-03-20T15:30:00Z"
+      },
+      "created_at": "2024-03-20T15:30:00Z"
+    },
+    {
+      "record_id": "R_20231215_001",
+      "visit_date": "2023-12-15",
+      "hospital": "北京协和医院",
+      "department": "心内科",
+      "doctor": "王医生",
+      "visit_type": "门诊",
+      "chief_complaint": "高血压复诊",
+      "diagnosis": [
+        {
+          "name": "高血压病2级",
+          "icd_code": "I10",
+          "type": "主要诊断"
+        }
+      ],
+      "examination_results": [
+        {
+          "exam_type": "生化检查",
+          "exam_date": "2023-12-15",
+          "items": [
+            {
+              "indicator_name": "空腹血糖",
+              "indicator_value": "6.2",
+              "unit": "mmol/L",
+              "reference_range": "3.9-6.1",
+              "status": "偏高"
+            },
+            {
+              "indicator_name": "总胆固醇",
+              "indicator_value": "5.4",
+              "unit": "mmol/L",
+              "reference_range": "<5.2",
+              "status": "偏高"
+            },
+            {
+              "indicator_name": "低密度脂蛋白",
+              "indicator_value": "3.2",
+              "unit": "mmol/L",
+              "reference_range": "<3.4",
+              "status": "偏高"
+            }
+          ]
+        },
+        {
+          "exam_type": "血压测量",
+          "exam_date": "2023-12-15",
+          "items": [
+            {
+              "indicator_name": "收缩压",
+              "indicator_value": "145",
+              "unit": "mmHg",
+              "reference_range": "90-140",
+              "status": "偏高"
+            },
+            {
+              "indicator_name": "舒张压",
+              "indicator_value": "92",
+              "unit": "mmHg",
+              "reference_range": "60-90",
+              "status": "偏高"
+            }
+          ]
+        }
+      ],
+      "doctor_advice": "调整降压药剂量，低盐饮食，3个月后复查",
+      "next_visit_date": "2024-03-15",
+      "created_at": "2023-12-15T11:00:00Z"
+    }
+  ],
+  "health_indicators_tracking": {
+    "tracked_indicators": [
+      {
+        "indicator_name": "收缩压",
+        "category": "生命体征",
+        "unit": "mmHg",
+        "reference_range": "90-140",
+        "history": [
+          { "date": "2024-03-20", "value": "138", "status": "正常", "record_id": "R_20240320_001" },
+          { "date": "2023-12-15", "value": "145", "status": "偏高", "record_id": "R_20231215_001" }
+        ]
+      },
+      {
+        "indicator_name": "舒张压",
+        "category": "生命体征",
+        "unit": "mmHg",
+        "reference_range": "60-90",
+        "history": [
+          { "date": "2024-03-20", "value": "88", "status": "正常", "record_id": "R_20240320_001" },
+          { "date": "2023-12-15", "value": "92", "status": "偏高", "record_id": "R_20231215_001" }
+        ]
+      },
+      {
+        "indicator_name": "空腹血糖",
+        "category": "生化",
+        "unit": "mmol/L",
+        "reference_range": "3.9-6.1",
+        "history": [
+          { "date": "2024-03-20", "value": "6.5", "status": "偏高", "record_id": "R_20240320_001" },
+          { "date": "2023-12-15", "value": "6.2", "status": "偏高", "record_id": "R_20231215_001" }
+        ]
+      },
+      {
+        "indicator_name": "低密度脂蛋白",
+        "category": "生化",
+        "unit": "mmol/L",
+        "reference_range": "<3.4",
+        "history": [
+          { "date": "2024-03-20", "value": "3.6", "status": "偏高", "record_id": "R_20240320_001" },
+          { "date": "2023-12-15", "value": "3.2", "status": "偏高", "record_id": "R_20231215_001" }
+        ]
+      }
+    ]
+  },
+  "follow_up_reminders": [
+    {
+      "reminder_id": "F_20240320_001",
+      "type": "复诊",
+      "title": "心内科复诊",
+      "description": "复查血糖、血脂，评估降压治疗效果",
+      "target_date": "2024-06-20",
+      "related_record_id": "R_20240320_001",
+      "status": "待处理",
+      "created_at": "2024-03-20T15:30:00Z"
+    }
+  ],
+  "metadata": {
+    "version": "1.0",
+    "last_analysis_date": "2024-03-20T15:30:00Z",
+    "total_records": 2
+  }
+}
